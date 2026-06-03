@@ -1,0 +1,6 @@
+# Portfolio — Ignore
+extract.ps1
+extract_pdf.py
+*.log
+.DS_Store
+Thumbs.db
